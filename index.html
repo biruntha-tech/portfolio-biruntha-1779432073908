@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biruntha | Creative</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+        :root { --primary: #8b5cf6; }
+        body { font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #1a1a2e, #16213e, var(--primary)); background-size: 400% 400%; animation: gradientBG 15s ease infinite; color: white; min-height: 100vh; padding: 5%; margin: 0; display: flex; flex-direction: column; align-items: center; }
+        
+        .glass-card { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.2); padding: 40px; max-width: 800px; width: 100%; box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); animation: scaleUp 1s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        
+        h1 { font-size: 3.5rem; margin: 0 0 10px 0; background: -webkit-linear-gradient(45deg, #fff, rgba(255,255,255,0.5)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-align: center; }
+        .bio { font-size: 1.2rem; text-align: center; margin-bottom: 40px; color: rgba(255,255,255,0.8); }
+        
+        h2 { font-size: 1.5rem; margin-top: 30px; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 10px; }
+        
+        .skills-wrap { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; }
+        .skill-pill { background: rgba(255,255,255,0.15); padding: 8px 16px; border-radius: 8px; font-size: 0.9rem; font-weight: bold; transition: all 0.3s; cursor: default; }
+        .skill-pill:hover { background: var(--primary); transform: translateY(-5px) scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        
+        .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 20px; }
+        .project-box { background: rgba(0,0,0,0.2); padding: 20px; border-radius: 15px; text-align: center; transition: all 0.4s; border: 1px solid transparent; }
+        .project-box:hover { border-color: rgba(255,255,255,0.5); transform: translateY(-10px); background: rgba(255,255,255,0.1); }
+        
+        .btn-group { display: flex; justify-content: center; gap: 20px; margin-top: 50px; }
+        .btn { padding: 12px 30px; border-radius: 50px; text-decoration: none; color: white; font-weight: bold; transition: all 0.3s; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); }
+        .btn.primary { background: var(--primary); border-color: var(--primary); }
+        .btn:hover { transform: scale(1.1); box-shadow: 0 0 20px var(--primary); }
+        
+        @keyframes gradientBG { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+        @keyframes scaleUp { from { transform: scale(0.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    </style>
+</head>
+<body>
+    <div class="glass-card">
+        <h1>Biruntha</h1>
+        <p class="bio">My Achievements
+I joined Hope3 Foundation in 2024, where I started learning Flutter development. After gaining strong knowledge in Flutter, I successfully developed my first Quiz App, followed by a Chemistry Quiz App as a practice and experimental project.
+My work and development skills were recognized, which led me to join Arjava Technologies as a Flutter Mobile App Developer Intern. My first client project at Arjava Technologies was CrewCall. Due to the successful progress and quality of my work, I was given opportunities to work on additional projects.
+Later, I joined Hope3 Services as a Mobile App Developer. During my time there, I worked on multiple client projects including:
+DFW Temple Walk App
+CSMT Temple Walk App
+CrewCall
+Overall, I have worked on 3 client-based mobile applications and several personal projects focused on improving user experience and real-world functionality.
+Currently, I am developing:
+A Version & Privacy Policy Control Panel
+An English learning application called One Word Wonder, which is currently in the Play Store deployment process.
+Through these experiences, I have gained practical knowledge in:
+Flutter Mobile App Development
+Firebase Integration
+Play Store Deployment
+UI/UX Design
+Client Project Handling
+Real-time Application Development</p>
+        
+        <h2>Skills</h2>
+        <div class="skills-wrap">
+            <div class="skill-pill">developer</div>
+        </div>
+        
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="project-box"><h3>many client project</h3></div>
+        </div>
+        
+        <div class="btn-group">
+            <a href="https://github.com/biruntha-tech" class="btn primary" target="_blank">GitHub Profile</a>
+            <a href="https://www.linkedin.com/in/biruntha-mageshwaran-226a95306?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="btn" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+</body>
+</html>
